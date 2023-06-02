@@ -1,5 +1,5 @@
 Welcome to the API-Project wiki!
-```js
+
 store = {
   session: {},
   groups: {
@@ -47,4 +47,3 @@ store = {
     },
   },
 };
-```js
